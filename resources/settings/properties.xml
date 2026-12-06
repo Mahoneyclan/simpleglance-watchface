@@ -1,0 +1,22 @@
+<properties xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+
+    <!-- Stored as actual 0xRRGGBB hex values -->
+    <property id="BgColor"    type="number">0x000000</property>
+    <property id="HourColor"  type="number">0xFFFFFF</property>
+    <property id="MinColor"   type="number">0xFF8000</property>
+
+    <!-- Bottom bar field indices: 0=None 1=Steps 2=Calories 3=Distance 4=Floors 5=ActiveMin 7=Elevation.
+         6 was HeartRate (retired; HR now has its own panel). Never reuse 6: it may be stored on users' watches. -->
+    <property id="LeftField"  type="number">1</property>
+    <property id="RightField" type="number">4</property>
+
+    <property id="Use24h" type="boolean">false</property>
+
+    <!-- Arc label: 0=None 1=Battery% 2=BatteryDays -->
+    <property id="ArcLabel" type="number">1</property>
+
+    <!-- Side panels: false hides the box so the digits underneath show in full -->
+    <property id="ShowHeartRate"     type="boolean">true</property>
+    <property id="ShowNotifications" type="boolean">true</property>
+
+</properties>

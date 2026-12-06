@@ -1,0 +1,6 @@
+# Python packages for the developer scripts in tools/ and image-generators/.
+# Not needed to build or run the watch face. Install with:
+#   python3 -m pip install -r requirements.txt
+# Pinned to versions tested with these scripts (Python 3.13, 2026-10-29).
+Pillow==11.1.0        # tools/switch_font.py, image-generators/generate_store_assets.py
+numpy==2.2.2          # image-generators/generate_store_assets.py

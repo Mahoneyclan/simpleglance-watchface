@@ -1,0 +1,38 @@
+# Connect IQ build output
+bin/
+*.prg
+*.prg.debug
+*.iq
+
+# Jungle file (auto-generated)
+# Uncomment if you want to ignore it:
+# *.jungle
+
+# IDE files
+.vscode/
+*.code-workspace
+.settings/
+.project
+.classpath
+
+# Developer key — do not commit
+developer_key
+developer_key.der
+
+# macOS
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Owner's private working notes (kept on disk, never published)
+CLAUDE.md
+docs/DECISIONS.md
+docs/BACKLOG.md
+docs/review/
+docs/scorecards/
+docs/plans/
+docs/PARKED*
+docs/HANDOFF*
+NEXT_SESSION.md
+store/LISTING.md
